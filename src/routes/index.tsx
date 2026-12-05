@@ -29,7 +29,8 @@ const SLUZBY = [
   "Kompletní stavební realizace",
 ];
 
-const TELEFON = "+420 777 123 456";
+const TELEFON = "+420 777 833 066";
+const ICO = "23580747";
 const EMAIL = "info@stavogroup.cz";
 
 function Logo() {
@@ -107,6 +108,7 @@ function Index() {
             <span className="flex items-center gap-2"><Phone className="size-4 text-primary" />{TELEFON}</span>
             <span className="flex items-center gap-2"><Mail className="size-4 text-primary" />{EMAIL}</span>
             <span className="flex items-center gap-2"><MapPin className="size-4 text-primary" />Praha a okolí</span>
+            <span>IČO: {ICO}</span>
           </div>
         </div>
       </section>
@@ -114,7 +116,7 @@ function Index() {
       <footer className="border-t">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-8">
           <Logo />
-          <p className="text-sm text-muted-foreground">© {new Date().getFullYear()} – Všechna práva vyhrazena | STAVO GROUP</p>
+          <p className="text-sm text-muted-foreground">IČO: {ICO} · © {new Date().getFullYear()} – Všechna práva vyhrazena | STAVO GROUP</p>
         </div>
       </footer>
     </div>
