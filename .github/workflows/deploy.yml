@@ -1,4 +1,3 @@
-
 name: Deploy STAVO GROUP
 
 on:
@@ -22,17 +21,10 @@ jobs:
         uses: oven-sh/setup-bun@v2
 
       - name: Install dependencies
-        run: |
-          bun install
-          bun add --dev nitro@3.0.260903-beta
-
-      - name: Check Nitro version
-        run: bun pm ls | grep nitro
+        run: bun install --frozen-lockfile
 
       - name: Build website
-        run: bun run build
-        env:
-          NITRO_PRESET: github-pages
+        run: bunx vite build --config vite.config.github.ts
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
