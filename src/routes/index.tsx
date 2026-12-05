@@ -60,7 +60,7 @@ function Index() {
       </header>
 
       <section className="relative flex min-h-[640px] items-center overflow-hidden">
-        <img src={hero.url} alt="Moderní rodinný dům" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
+       <img src="/images/hero.jpg" alt="Moderní rodinný dům" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-linear-to-r from-black/75 via-black/45 to-transparent" />
         <div className="relative mx-auto w-full max-w-6xl px-6 py-24 text-white">
           <span className="inline-block rounded-md bg-primary px-3 py-1 text-sm font-semibold text-primary-foreground">Stavby • Rekonstrukce • Řemesla</span>
@@ -75,7 +75,7 @@ function Index() {
       </section>
 
       <section id="sluzby" className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-24 md:grid-cols-2">
-        <img src={byt.url} alt="Zrekonstruovaný byt" loading="lazy" className="aspect-[4/3] w-full rounded-3xl object-cover" />
+        <img src="/images/byt.jpg" alt="Zrekonstruovaný byt" loading="lazy" className="aspect-[4/3] w-full rounded-3xl object-cover" />
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-muted-foreground">Pod značkou STAVO GROUP</p>
           <h2 className="mt-3 text-4xl font-extrabold">Vše pro vaši stavbu na jednom místě</h2>
