@@ -22,7 +22,12 @@ jobs:
         uses: oven-sh/setup-bun@v2
 
       - name: Install dependencies
-        run: bun install
+        run: |
+          bun install
+          bun add --dev nitro@3.0.260903-beta
+
+      - name: Check Nitro version
+        run: bun pm ls | grep nitro
 
       - name: Build website
         run: bun run build
