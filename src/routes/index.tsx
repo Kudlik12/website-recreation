@@ -82,7 +82,7 @@ function Index() {
           <ul className="mt-8 space-y-4">
             {SLUZBY.map((s) => (
               <li key={s} className="flex items-center gap-4 text-lg">
-                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-primary"><Check className="size-4" /></span>{s}
+                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground"><Check className="size-4" /></span>{s}
               </li>
             ))}
           </ul>
