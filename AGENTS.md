@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Calculator pricing lives in src/lib/kalkulace.ts with tests in src/test/kalkulace.test.ts — keeps prices editable in one place.
